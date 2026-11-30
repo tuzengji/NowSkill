@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-16",
+  "snapshot_date": "2026-11-30",
   "default_destination": "~/.agents/skills",
   "policy": {
     "owned_skills_are_vendored": true,
@@ -522,6 +522,18 @@
       "observed_at": "~/LovingHeart/ShouYuLove/以手寻语SignTrace/第十一届残疾人数据科学研讨会/.agents/skills/academic-pipeline",
       "package_dependencies": "Sibling skills and shared, scripts, docs from the same upstream revision",
       "installation": "Project-local source snapshot with four .agents/skills symlinks; preserve package-relative references"
+    },
+    {
+      "name": "kingdee-reimbursement",
+      "ownership": "owned",
+      "scope": "project",
+      "source": {
+        "type": "bundled",
+        "path": "owned/kingdee-reimbursement",
+        "skill_sha256": "af219d3618abaa327af3df4e28f61371d41e88681e94b2a48b505757ed44748c"
+      },
+      "observed_at": "~/UniPat/发票报销/skills/kingdee-reimbursement",
+      "installation": "Project-local skill, invoked by the project AGENTS.md; keep out of user-level skill roots"
     }
   ]
 }
