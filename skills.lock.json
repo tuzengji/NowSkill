@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-21",
   "default_destination": "~/.agents/skills",
   "policy": {
     "owned_skills_are_vendored": true,
@@ -124,6 +124,20 @@
         "skill_sha256": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3"
       },
       "observed_at": "~/.agents/skills/domain-modeling"
+    },
+    {
+      "name": "fast-anything",
+      "ownership": "third-party",
+      "enabled": true,
+      "source": {
+        "type": "github",
+        "repository": "https://github.com/EL4CTEO/fast-anything.git",
+        "ref": "632f1fbcca5edff8f648c0db286e7555765ccf95",
+        "path": "skills/fast-anything",
+        "url": "https://github.com/EL4CTEO/fast-anything/tree/632f1fbcca5edff8f648c0db286e7555765ccf95/skills/fast-anything",
+        "skill_sha256": "28029cdf7c0b7530be6a24ad1d843109359c9a1a49a3b5cdaa6a55c067cccd64"
+      },
+      "observed_at": "~/.agents/skills/fast-anything"
     },
     {
       "name": "find-skills",

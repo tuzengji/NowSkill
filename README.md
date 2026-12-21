@@ -44,7 +44,7 @@ python3 scripts/sync.py --dest /path/to/agent/skills --root /path/to/legacy/skil
 
 这里的“官方保留”指内置/system/runtime Skill。手动安装的 OpenAI curated Skill 仍属于清单管理范围。用户级目录遵循[官方 Skill 目录说明](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)。
 
-当前用户级清单包含 32 个 Skill，均来自第三方。
+当前用户级清单包含 33 个 Skill，均来自第三方。
 
 同步只迁移 Skill 文件，不迁移 API Token、MCP 登录状态或其他凭据。新 Skill 通常会自动出现，必要时重启 Agent。
 
@@ -66,6 +66,7 @@ python3 scripts/sync.py --dest /path/to/agent/skills --root /path/to/legacy/skil
 | --- | --- |
 | `codebase-design` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/codebase-design)；深模块设计、职责与调用规则审查，包含设计及测试参考，锁定版本见清单 |
 | `domain-modeling` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/domain-modeling)；澄清领域概念、维护术语表与架构决策记录，包含格式模板，锁定版本见清单 |
+| `fast-anything` | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything/tree/632f1fbcca5edff8f648c0db286e7555765ccf95/skills/fast-anything)，定位程序耗时并比较优化方案。需另装同版本命令行工具 `npm install -g @el4cteo/fast-anything@3.2.0`。 |
 | `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
 | `lark-base`, `lark-shared` | [Feishu well-known skills](https://open.feishu.cn/.well-known/skills/index.json) |
 | `playwright` | [openai/skills](https://github.com/openai/skills) |
