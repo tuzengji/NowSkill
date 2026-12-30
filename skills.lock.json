@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-30",
   "default_destination": "~/.agents/skills",
   "policy": {
     "owned_skills_are_vendored": true,
@@ -456,6 +456,18 @@
         "skill_sha256": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0"
       },
       "observed_at": "~/.agents/skills/tdd"
+    },
+    {
+      "name": "tu-wechat-style",
+      "ownership": "owned",
+      "enabled": true,
+      "source": {
+        "type": "bundled",
+        "path": "owned/tu-wechat-style",
+        "skill_sha256": "cb58c5cd6fb6f81c1a58b44a7caf5492126ee2a6cbd905f4448f2585485a8bbb",
+        "content_sha256": "sha256:483e9a320a0c355a40375fb0b2cdb8be983c2562172215851b7d586cdbf80093"
+      },
+      "observed_at": "~/.agents/skills/tu-wechat-style"
     },
     {
       "name": "writing-for-agents",
